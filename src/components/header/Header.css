@@ -1,0 +1,73 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #90ee90; /* lightgreen */
+  padding: 20px;
+  text-align: center;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.header-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.header-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+
+.header-title {
+  font-size: 32px; /* Increased font size for prominence */
+  color: #222; /* Slightly darker color for better contrast */
+  text-transform: uppercase; /* Make it uppercase for a professional look */
+  letter-spacing: 2px; /* Add some letter spacing */
+  margin-left: 10px; /* Space between logo and title */
+  font-weight: bold;
+}
+
+.impact-phrase {
+  font-size: 16px;
+  color: #555;
+  margin-top: 5px;
+  font-weight: normal;
+}
+
+.favorites-button {
+  background-color: #4CAF50; /* Green */
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.favorites-button:hover {
+  background-color: #45a049;
+}
+
+
+

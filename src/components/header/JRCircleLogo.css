@@ -1,0 +1,23 @@
+.jr-circle-logo {
+  width: 50px;
+  height: 50px;
+  border: 2px solid #333; /* Borda escura para o círculo */
+  border-radius: 50%; /* Transforma em um círculo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 5px; /* Espaçamento em relação à frase de impacto */
+  background-color: #76c74d; /* Cor de fundo sólida para o círculo */
+  position: relative;
+  overflow: hidden; /* Garante que o texto não ultrapasse os limites */
+}
+
+.jr-text {
+  font-size: 30px;
+  font-weight: bold;
+  color: #fff; /* Precisa de uma cor para contrastar com o fundo */
+  mix-blend-mode: destination-out; /* Cria o efeito de recorte (knockout) */
+  position: relative;
+  z-index: 1; /* Garante que o texto fique acima de efeitos de fundo */
+}
+
